@@ -4136,6 +4136,7 @@
                     const timingDecision = computeHumanGradientDecision(chosenMove, mpv, sentFEN, state.localStartClocks, { pickMove: false });
                     applyHumanTiming(timingDecision.targetTotalMs);
                 }
+                
             }
             state.lastCandidates = buildCandidatesFromMultiPV(mpv, sentFEN, chosenMove);
 
@@ -4144,7 +4145,7 @@
             updateUI();
         }
 
-        const CLOUD_APIS = ["chessapi", "chessvox", "sfonline"];
+        const CLOUD_APIS = ["chessapi", "chessvox"];
         const CLOUD_API_LABELS = {
             chessapi: "chess-api.com",
             chessvox: "chessvox.com",
