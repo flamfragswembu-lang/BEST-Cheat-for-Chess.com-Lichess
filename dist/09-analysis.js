@@ -4144,7 +4144,7 @@
             updateUI();
         }
 
-        const CLOUD_APIS = ["chessapi", "chessvox", "sfonline"];
+        const CLOUD_APIS = ["chessapi", "chessvox"];
         const CLOUD_API_LABELS = {
             chessapi: "chess-api.com",
             chessvox: "chessvox.com",
